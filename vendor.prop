@@ -1,2 +1,7 @@
 # Bluetooth
 bluetooth.device.default_name=Galaxy A10
+
+# Memory: 2 GB. Compressed RAM at 75% (about 1.4 GB) keeps more apps open, and lmkd may
+# still close the oldest cached apps when free memory touches the high watermark.
+ro.vendor.exynos.ram.zram_default=75
+ro.lmk.lowmem_min_oom_score=950
